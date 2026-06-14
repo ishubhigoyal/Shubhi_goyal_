@@ -1,0 +1,62 @@
+RUBRICS - Time Heist v1 Browser Game
+Total: 30
+
+1. Homepage background color is #0A0A1A.
+
+2. Title text reads "TIME HEIST" at 64pt bold and is centered on the page.
+
+3. Title color is #F0C040.
+
+4. Login button is 180x55px with background color #8B0000 and white text at 20pt.
+
+5. Register button is 180x55px with background color #2A2A2A and white text at 20pt.
+
+6. Login page has an email input field and a password input field.
+
+7. Login submit button is 180x50px, background #8B0000, white text "LOGIN" at 18pt.
+
+8. Register page has four input fields: username, email, password, confirm password.
+
+9. Register page has a link below the form reading "Already have an account? Login here".
+
+10. Dashboard top bar shows the logged-in player's username on the left at 18pt white.
+
+11. Dashboard top bar shows the player's XP count on the right at 18pt white.
+
+12. Dashboard displays four era cards in a 2x2 grid, each card 280x180px.
+
+13. Era 1 card shows "AVAILABLE" after a new user registers.
+
+14. Era 2, 3, and 4 cards show "LOCKED" until the mission before each is completed.
+
+15. A completed era card shows a gold check icon in the top right corner of the card.
+
+16. Era 1 mission screen background is #1A0F00.
+
+17. Era 2 mission screen background is #0A0A0A.
+
+18. Era 3 mission screen background is #1A1000.
+
+19. Era 4 mission screen background is #000D1A.
+
+20. Mission screen era name is at 32pt bold gold #F0C040 at the top.
+
+21. On puzzle completion an "ARTIFACT STOLEN" banner shows at 36pt bold gold centered for 2 seconds.
+
+22. After the banner the correct timeline impact text for that era shows at 18pt white for 3 seconds.
+
+23. All four puzzles can be completed using mouse only.
+
+24. Artifact inventory shows collected artifacts in a 4 column grid, each card 160x160px.
+
+25. Uncollected artifact slots show as dark locked cards with a question mark.
+
+26. Leaderboard title "LEADERBOARD" is 36pt bold gold #F0C040 and centered.
+
+27. Leaderboard table has four columns: Rank, Username, Artifacts Collected, Total XP.
+
+28. The current logged-in player's row in the leaderboard is highlighted in dark red #8B0000.
+
+29. Player profile shows username at 28pt bold white, email at 16pt grey, XP at 20pt gold, artifact count at 20pt white.
+
+30. Completing a mission adds exactly 50 XP to the player's total.

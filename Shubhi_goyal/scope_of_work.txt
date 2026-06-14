@@ -1,0 +1,45 @@
+SCOPE OF WORK
+Time Heist - Browser Based Strategy Game
+Version 1.0 | Solo Dev Project
+
+Platform: Desktop | Chrome and Firefox
+
+-----------------------------------------------
+
+WHAT IS INCLUDED
+
+- 8 pages built and linked: Homepage, Login, Register, Dashboard, Mission Screen, Artifact Inventory, Leaderboard, Player Profile
+- User registration and login with session based auth and bcrypt password hashing
+- Dashboard with 4 era cards showing lock and unlock status per user
+- 4 era missions each with a themed puzzle, artifact collection, and timeline impact message
+- Artifact inventory showing collected and uncollected slots
+- Leaderboard showing top 10 players, updates on page load
+- Player profile showing XP, artifact count, and completed missions
+- 50 XP awarded per completed mission
+- Database with 3 tables: users, progress, leaderboard
+- Full source code in a ZIP file
+- README.md with setup steps and test credentials
+- Database schema .sql file
+
+-----------------------------------------------
+
+TECH STACK
+
+Frontend: HTML5, CSS3, vanilla JavaScript
+Backend: Node.js with Express or PHP
+Database: SQLite or MySQL
+Testing: Localhost only
+
+-----------------------------------------------
+
+NOT IN SCOPE
+
+- Mobile responsive layout
+- Real time multiplayer
+- Sound effects or music
+- Admin panel
+- Password reset by email
+- Social login
+- Payment or monetization
+- Deployment to a live server
+- Character selection or customization
